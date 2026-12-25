@@ -82,12 +82,17 @@ function Navbar() {
             <div className="px-8 py-7">
               <h2 className="mb-7 text-2xl font-bold">{currentMenu.heading}</h2>
               <div className="grid grid-cols-3 gap-x-10 gap-y-7">
-                {currentMenu.items.map(([title, description]) => (
-                  <Link key={title} to="/about" onClick={() => setActiveMenu(null)} className="group">
+                {currentMenu.items.map(([title, description]) => {
+                  const destination = title === 'Logistics and Delivery'
+                    ? '/logistics-and-delivery'
+                    : '/about';
+                  return (
+                  <Link key={title} to={destination} onClick={() => setActiveMenu(null)} className="group">
                     <span className="flex items-center gap-2 text-sm font-bold text-slate-950">{title}<ChevronRight className="h-4 w-4 text-lime-600 transition-transform group-hover:translate-x-1" /></span>
                     <span className="mt-1 block max-w-xs text-sm leading-5 text-slate-500">{description}</span>
                   </Link>
-                ))}
+                  );
+                })}
               </div>
             </div>
           </div>
