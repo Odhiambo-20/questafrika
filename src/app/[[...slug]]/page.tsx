@@ -21,6 +21,7 @@ import RobotsCatalog from '../../views/RobotsCatalog';
 import Signup from '../../views/Signup';
 import SolarPanels from '../../views/SolarPanels';
 import Support from '../../views/Support';
+import Logistics from '../../views/Logistics';
 
 const routes: Record<string, React.ComponentType> = {
   '/': Home, '/about': About, '/company': About, '/careers': Careers,
@@ -30,6 +31,7 @@ const routes: Record<string, React.ComponentType> = {
   '/partners': Partnerships, '/partnerships': Partnerships, '/privacy': PrivacyPolicy,
   '/robots': Robots, '/robots/catalog': RobotsCatalog, '/signup': Signup,
   '/solarpanels': SolarPanels, '/support': Support,
+  '/logistics': Logistics, '/logistics-and-delivery': Logistics,
 };
 
 export default function RoutePage() {
