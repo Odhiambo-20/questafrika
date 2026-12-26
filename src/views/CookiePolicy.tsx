@@ -8,12 +8,12 @@ export default function CookiePolicy() {
         <div className="rounded-3xl bg-slate-950 px-8 py-12 text-white md:px-14">
           <p className="text-sm font-semibold uppercase tracking-[.2em] text-emerald-300">Legal</p>
           <h1 className="mt-4 text-4xl font-bold tracking-tight md:text-5xl">Cookie Policy</h1>
-          <p className="mt-5 max-w-2xl text-slate-300">What cookies and similar technologies Allytic Labs uses and how you can control them.</p>
+          <p className="mt-5 max-w-2xl text-slate-300">What cookies and similar technologies QuestAfrika uses and how you can control them.</p>
           <p className="mt-8 text-sm text-slate-400">Last updated: 9 December 2026</p>
         </div>
 
         <article className="mt-8 rounded-3xl bg-white px-7 py-8 shadow-sm md:px-14 md:py-12">
-          <p className="text-[15px] leading-7 text-slate-600">This Cookie Policy should be read together with our <Link className="font-semibold text-emerald-700 underline" to="/privacy">Privacy Policy</Link>. It describes cookies, local storage, and similar technologies used on the Allytic Labs website. A cookie is a small text file stored on your device. Similar technologies can store or read information without using a traditional cookie.</p>
+          <p className="text-[15px] leading-7 text-slate-600">This Cookie Policy should be read together with our <Link className="font-semibold text-emerald-700 underline" to="/privacy">Privacy Policy</Link>. It describes cookies, local storage, and similar technologies used on the QuestAfrika website. A cookie is a small text file stored on your device. Similar technologies can store or read information without using a traditional cookie.</p>
 
           <section className="mt-10">
             <h2 className="text-2xl font-semibold text-slate-900">1. Cookie categories</h2>

@@ -21,12 +21,12 @@ export default function PrivacyPolicy() {
         <div className="rounded-3xl bg-slate-950 px-8 py-12 text-white md:px-14">
           <p className="text-sm font-semibold uppercase tracking-[.2em] text-emerald-300">Legal</p>
           <h1 className="mt-4 text-4xl font-bold tracking-tight md:text-5xl">Privacy Policy</h1>
-          <p className="mt-5 max-w-2xl text-slate-300">How Allytic Labs collects, uses, shares, and protects personal information.</p>
+          <p className="mt-5 max-w-2xl text-slate-300">How QuestAfrika collects, uses, shares, and protects personal information.</p>
           <p className="mt-8 text-sm text-slate-400">Last updated: 9 December 2026</p>
         </div>
 
         <article className="mt-8 rounded-3xl bg-white px-7 py-8 shadow-sm md:px-14 md:py-12">
-          <p className="text-[15px] leading-7 text-slate-600">This Privacy Policy applies to the Allytic Labs website and related services. Allytic Labs is operated by QuestAfrika. In this policy, “we”, “us”, and “our” mean Allytic Labs and QuestAfrika. This policy explains how we handle personal information when you visit our website, contact us, create an account, request a demo, or purchase our products and services.</p>
+          <p className="text-[15px] leading-7 text-slate-600">This Privacy Policy applies to the QuestAfrika website and related services. In this policy, “we”, “us”, and “our” mean QuestAfrika. This policy explains how we handle personal information when you visit our website, contact us, create an account, request a demo, or purchase our products and services.</p>
 
           <Section title="1. Information we collect">
             <p><strong className="text-slate-800">Information you provide:</strong> name, email address, phone number, company, delivery or billing details, account credentials, payment-related details, support requests, and any information included in a message or form submission.</p>

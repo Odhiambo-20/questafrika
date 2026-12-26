@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { ArrowRight, Package, Play, RotateCw, Truck } from 'lucide-react';
+import OrionViewer from '../components/OrionViewer';
 
 export default function Logistics() {
   const [carrier, setCarrier] = useState(true);
@@ -28,18 +29,7 @@ export default function Logistics() {
           </div>
 
           <div className="orion-showcase" aria-label="Animated Orion logistics robot demonstration">
-            <div className={`orion-stage ${running ? 'orion-stage--running' : ''}`}>
-              <div className="orion-shadow" />
-              <div className="orion-robot">
-                {carrier && <div className="orion-load">ORION CARGO</div>}
-                <div className="orion-deck"><span className="orion-port" /></div>
-                <div className="orion-shell"><span className="orion-panel"><b>●</b> ORION</span></div>
-                <div className="orion-led orion-led--front" />
-                <div className="orion-led orion-led--rear" />
-                <div className="orion-wheel orion-wheel--left" />
-                <div className="orion-wheel orion-wheel--right" />
-              </div>
-            </div>
+            <OrionViewer carrier={carrier} running={running} />
             <div className="mt-6 flex items-center justify-between text-sm text-slate-400">
               <span>{carrier ? 'Carrier configuration' : 'Free configuration'}</span>
               <span className="inline-flex items-center gap-2 text-emerald-300"><Truck className="h-4 w-4" /> Ready</span>

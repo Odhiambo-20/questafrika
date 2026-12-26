@@ -1,4 +1,6 @@
-const DEFAULT_API_ORIGIN = 'https://bella-technologies-prod.eba-pukad2pd.us-east-1.elasticbeanstalk.com';
+// Keep this as a fallback only. Deployments should set NEXT_PUBLIC_API_ORIGIN
+// (or VITE_API_ORIGIN for compatibility) in their environment.
+const DEFAULT_API_ORIGIN = 'https://questafrika-labs-prod.eba-pukad2pd.us-east-1.elasticbeanstalk.com';
 
 const trimTrailingSlashes = (value: string): string => value.replace(/\/+$/, '');
 
